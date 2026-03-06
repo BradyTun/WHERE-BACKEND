@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy[asyncio]
+asyncpg
+alembic
+python-dotenv
+pydantic
+pydantic[email]
+passlib[bcrypt]
+argon2-cffi
+python-jose
+greenlet
